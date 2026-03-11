@@ -1,13 +1,17 @@
-# 📘 Curso de JavaScript - Udemy  
+# 📚 JavaScript Course - Udemy
 
-Repositório criado para registrar meus estudos e exercícios do curso de **JavaScript** na Udemy.  
+Repository created to record my **studies, notes, and exercises** from the **JavaScript course on Udemy**.
 
-## 📂 Estrutura
-- `anotacoes/` → conceitos e resumos  
-- `exercicios/` → exercícios práticos  
-- `projetos/` → mini projetos  
+## 📂 Repository Structure
 
-## 🚀 Objetivo
-Aprender e praticar JavaScript para construir uma base sólida em programação.  
+- 📁 **notes/** → concepts, summaries, and study notes  
+- 📁 **exercises/** → practical exercises from the course  
+- 📁 **projects/** → mini projects developed during the learning process  
 
-📌 Status: **Em andamento**  
+## 🚀 Objective
+
+Learn and practice **JavaScript** to build a **solid foundation in programming and web development**.
+
+## 📌 Status
+
+🟢 In progress
